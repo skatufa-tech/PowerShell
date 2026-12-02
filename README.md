@@ -22,6 +22,12 @@ PowerShell resources for deploying or managing ZeeDrive in managed Windows envir
 - Adapt the script to your environment and management platform.
 - Test installation, detection, and execution behavior before broad deployment.
 
+### 3. Zoom Uninstall Utility for Intune and SCCM (CleanZoom)
+
+This folder contains the Win32 package and custom PowerShell detection script used to silently remove both per-user (AppData\Roaming\Zoom\bin) and machine-wide (C:\Program Files\Zoom\bin) Zoom desktop installations on Windows 10 and Windows 11 endpoints.
+
+For the full deployment screenshots, Before and After verification, and troubleshooting matrix, follow the full TechEUC Intune and SCCM walkthrough on [https://techeuc.com/uninstall-zoom-using-intune/]
+
 ## Intended Use Cases
 
 These scripts may be useful for:
